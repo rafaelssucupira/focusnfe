@@ -1,0 +1,15 @@
+{
+    "name": "rafaelssucupira/focusnfe",
+    "autoload": {
+        "psr-4": {
+            "FocusNfe\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "rafaelssucupira",
+            "email": "rafaelssucupira@gmail.com"
+        }
+    ],
+    "require": {}
+}
